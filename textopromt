@@ -1,0 +1,67 @@
+"Escribe una guía paso a paso detallada sobre cómo [Crear un huerto urbano] para principiantes, enfocándote en [el tipo de suelo] y [el riego]."
+
+  -"Genera un plan de 7 días para [Aprender a tocar la guitarra], incluyendo [ejercicios diarios] y [recursos recomendados]."
+  -"Dame las instrucciones completas para [Hornear pan de masa madre], desde [la preparación de la masa] hasta [el horneado final], con consejos para [lograr una corteza crujiente]."
+
+  -"Diseña un tutorial para [Configurar una red Wi-Fi segura] en casa, explicando [la elección de la contraseña] y [la configuración del router]."
+
+  -"Explica el proceso de [Crear un podcast] de principio a fin, cubriendo [el equipo necesario], [la grabación] y [la publicación]."
+
+  -II. Prompts de Habilidades y Aprendizaje
+  -"Enumera las mejores técnicas para [Mejorar la memoria] al estudiar, y cómo aplicarlas en [un entorno de aprendizaje virtual]."
+
+  -"Instrucciones sobre cómo realizar correctamente [el ejercicio de levantamiento de pesas], especificando [la postura ideal] y [los errores comunes a evitar]."
+
+  -"¿Cómo se puede [Negociar un aumento de sueldo] de manera efectiva? Proporciona un guion o pasos clave para [la reunión con el jefe]."
+
+  -"Explícame los pasos para [Aprender los conceptos básicos de programación en Python], con un enfoque en [la sintaxis de bucles y condicionales]."
+
+  -"Desglosa el método para [Hacer un presupuesto personal mensual] detallado, incluyendo categorías para [gastos fijos] y [ahorro]."
+
+  -III. Prompts de Solución de Problemas y Mantenimiento
+  
+  -"Proporciona un manual de solución de problemas para cuando [Mi computadora portátil está lenta], con 5 pasos para [optimizar el rendimiento]."
+
+  -"¿Cómo debo realizar [el mantenimiento básico de mi bicicleta], específicamente [el ajuste de los frenos] y [la limpieza de la cadena]?"
+
+  -"Instrucciones para [Cambiar una llanta pinchada] de un automóvil de forma segura, con una lista de [herramientas necesarias]."
+
+  -"Dime los pasos a seguir para [Resolver un conflicto] con un compañero de trabajo de manera profesional y [mantener la calma]."
+
+  -"Genera una lista de verificación y un proceso para [Desinfectar mi hogar] a fondo después de [una gripe o enfermedad]."
+
+  -IV. Prompts de Herramientas y Software
+  -"Dame una guía de inicio rápido sobre cómo usar [la herramienta de pluma] en Adobe Illustrator para [crear formas vectoriales básicas]."
+
+  -"¿Cómo puedo utilizar [la función VLOOKUP] en Microsoft Excel para [buscar datos en una tabla grande]?"
+
+  -"Explica el proceso para [Crear un filtro] en Gmail para [organizar correos electrónicos de un remitente específico]."
+
+  -"Instrucciones sobre cómo [Exportar y optimizar una imagen] en formato JPG para [subirla a una página web] sin perder calidad."
+
+  -"Muestra el flujo de trabajo para [Editar un video corto] en [DaVinci Resolve], desde [la importación de clips] hasta [la exportación final]."
+
+  -V. Prompts de Metodología y Estrategia
+  -"Explica la metodología Getting Things Done (GTD). ¿Cuáles son los 5 pasos clave para [capturar y procesar tareas]?"
+
+  -"¿Cómo se lleva a cabo un Análisis FODA para [evaluar la viabilidad de un nuevo negocio]?"
+
+  -"Detalla la estrategia para [Escribir un ensayo persuasivo] de alta calidad, enfocándote en [la estructura de los argumentos]."
+
+  -"Instrucciones para [Dirigir una reunión de equipo] eficiente, incluyendo cómo [establecer la agenda] y [asignar tareas]."
+ 
+ -"Describe la técnica Pomodoro. ¿Cómo puedo usarla para [mantener la concentración en un proyecto tedioso]?"
+
+  -VI. Prompts Variados y Creativos
+  -"Dime los pasos para [Preparar un café expreso perfecto] usando [una máquina de palanca], con consejos sobre [el molido del grano]."
+
+  -"Guía para [Hacer un nudo de corbata Windsor] por primera vez, con imágenes mentales o descripciones claras de [la secuencia de vueltas]."
+
+  -"¿Cómo debo [Cuidar una planta de orquídea], incluyendo instrucciones sobre [la luz, la humedad y el trasplante]?"
+
+  -"Instrucciones para [Redactar una carta de presentación impactante] para un puesto en [marketing digital]."
+
+ - "Explica el proceso de [Hacer un doblado de ropa estilo Marie Kondo] para [camisetas] y [pantalones]."
+  providers:
+  - openai:gpt-5
+  - openai:gpt-5-mini
